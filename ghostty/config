@@ -10,7 +10,7 @@ term = xterm-256color
 title="干杯☕️"
 window-title-font-family="Maple Mono NF CN"
 
-theme = TokyoNight
+theme = Kanagawa Wave
 # cursor-color = cba6f7
 font-size = 14
 font-feature = -calt
