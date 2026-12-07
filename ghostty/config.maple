@@ -1,0 +1,19 @@
+font-family = Maple Mono NF CN
+font-size = 12
+theme = Catppuccin Mocha
+
+background-opacity = 0.9
+background-blur = true
+macos-titlebar-style = transparent
+
+cursor-opacity = 0.9
+cursor-style      = block
+cursor-style-blink = false
+cursor-click-to-move = false
+shell-integration-features = no-cursor
+
+window-padding-x = 6
+window-padding-y = 12
+window-padding-balance = true
+window-padding-color = background
+window-vsync = true
