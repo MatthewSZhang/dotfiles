@@ -8,6 +8,6 @@
 .DS_Store
 !fish/
 !fish/**
-fish/fish_variables
+fish/fish_variables*
 !ghostty/
 !ghostty/**
