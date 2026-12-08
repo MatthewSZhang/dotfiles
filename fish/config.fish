@@ -7,28 +7,28 @@ fish_add_path /opt/homebrew/bin
 # pixi
 fish_add_path /Users/sikai/.pixi/bin
 
-# --- Conda ---
-if test -f /Users/sikai/miniforge3/bin/conda
-    eval /Users/sikai/miniforge3/bin/conda "shell.fish" "hook" $argv | source
-else
-    if test -f "/Users/sikai/miniforge3/etc/fish/conf.d/conda.fish"
-        source "/Users/sikai/miniforge3/etc/fish/conf.d/conda.fish"
-    else
-        fish_add_path /Users/sikai/miniforge3/bin
-    end
-end
-
-# --- Mamba ---
-set -gx MAMBA_EXE "/Users/sikai/miniforge3/bin/mamba"
-set -gx MAMBA_ROOT_PREFIX "/Users/sikai/miniforge3"
-if test -f $MAMBA_EXE
-    $MAMBA_EXE shell hook --shell fish --root-prefix $MAMBA_ROOT_PREFIX | source
-else
-    alias mamba $MAMBA_EXE
-end
-
 # --- Interactive-only setup ---
 if status is-interactive
+# --- Conda ---
+    if test -f /Users/sikai/miniforge3/bin/conda
+        eval /Users/sikai/miniforge3/bin/conda "shell.fish" "hook" $argv | source
+    else
+        if test -f "/Users/sikai/miniforge3/etc/fish/conf.d/conda.fish"
+            source "/Users/sikai/miniforge3/etc/fish/conf.d/conda.fish"
+        else
+            fish_add_path /Users/sikai/miniforge3/bin
+        end
+    end
+
+# --- Mamba ---
+    set -gx MAMBA_EXE "/Users/sikai/miniforge3/bin/mamba"
+    set -gx MAMBA_ROOT_PREFIX "/Users/sikai/miniforge3"
+    if test -f $MAMBA_EXE
+        $MAMBA_EXE shell hook --shell fish --root-prefix $MAMBA_ROOT_PREFIX | source
+    else
+        alias mamba $MAMBA_EXE
+    end
+
     if test "$TERM" = "dumb"
         return
     end

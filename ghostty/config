@@ -1,5 +1,7 @@
 command = /opt/homebrew/bin/fish
 
+custom-shader = ~/.config/ghostty/shaders/cursor_lightning.glsl
+
 auto-update-channel = tip
 
 macos-icon = paper
