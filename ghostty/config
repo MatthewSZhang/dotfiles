@@ -23,7 +23,8 @@ font-family = Maple Mono NF CN
 background-opacity = 0.99
 unfocused-split-opacity = 0.5
 background-blur = macos-glass-clear
-macos-titlebar-style = tabs
+# macos-titlebar-style = tabs
+macos-titlebar-style = hidden
 
 cursor-opacity = 0.9
 cursor-style      = block
