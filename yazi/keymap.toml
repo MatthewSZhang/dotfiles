@@ -8,3 +8,8 @@ desc = "Maximize or restore the preview pane"
 on   = "s"
 run  = "search --via=fd --args='-HI'"
 desc = "Search all files with fd (including hidden and ignored)"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "k" ]
+run  = "cd ~/Desktop"
+desc = "Go to Desktop"
