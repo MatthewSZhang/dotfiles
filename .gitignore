@@ -13,3 +13,5 @@ fish/fish_variables*
 !ghostty/**
 !aerospace/
 !aerospace/**
+!kitty/
+!kitty/**

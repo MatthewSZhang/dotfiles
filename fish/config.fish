@@ -1,5 +1,6 @@
 # --- PATH ---
 # fish_add_path automatically deduplicates and prepends to PATH
+fish_add_path /usr/local/bin
 # uv
 fish_add_path $HOME/.local/bin
 # homebrew
@@ -9,9 +10,10 @@ fish_add_path /Users/sikai/.pixi/bin
 
 # --- Interactive-only setup ---
 if status is-interactive
-# --- Conda ---
+    starship init fish | source
+    # --- Conda ---
     if test -f /Users/sikai/miniforge3/bin/conda
-        eval /Users/sikai/miniforge3/bin/conda "shell.fish" "hook" $argv | source
+        eval /Users/sikai/miniforge3/bin/conda "shell.fish" hook $argv | source
     else
         if test -f "/Users/sikai/miniforge3/etc/fish/conf.d/conda.fish"
             source "/Users/sikai/miniforge3/etc/fish/conf.d/conda.fish"
@@ -20,16 +22,16 @@ if status is-interactive
         end
     end
 
-# --- Mamba ---
-    set -gx MAMBA_EXE "/Users/sikai/miniforge3/bin/mamba"
-    set -gx MAMBA_ROOT_PREFIX "/Users/sikai/miniforge3"
+    # --- Mamba ---
+    set -gx MAMBA_EXE /Users/sikai/miniforge3/bin/mamba
+    set -gx MAMBA_ROOT_PREFIX /Users/sikai/miniforge3
     if test -f $MAMBA_EXE
         $MAMBA_EXE shell hook --shell fish --root-prefix $MAMBA_ROOT_PREFIX | source
     else
         alias mamba $MAMBA_EXE
     end
 
-    if test "$TERM" = "dumb"
+    if test "$TERM" = dumb
         return
     end
 
@@ -57,7 +59,7 @@ if status is-interactive
     end
 
     # Aliases
-    alias lg 'lazygit'
+    alias lg lazygit
     alias l 'eza --oneline --icons=always'
     alias ls 'eza --icons=always'
     alias ll 'eza --long --icons=always --header'
