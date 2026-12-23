@@ -220,7 +220,7 @@ gaps.outer.right =      0
     alt-shift-l = ['join-with right', 'mode main']
 
 [[on-window-detected]]
-if = 'test %{app-bundle-id} = com.cisco.anyconnect.gui'
+if = 'test %{app-bundle-id} = com.cisco.anyconnect.gui || test %{app-bundle-id} = cn.com.ruijie.sslvpn'
 check-further-callbacks = true
 run = ['layout floating', 'move-node-to-workspace Q']
 
