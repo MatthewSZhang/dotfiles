@@ -1,0 +1,2 @@
+# Launch obsidian
+launch --title "" --cwd=~/Documents/obsidian/obsidian_personal nvim

@@ -1,0 +1,9 @@
+# Setup pi coding agent working session
+layout tall:bias=50;full_size=1
+
+launch --title "󰏿" --cwd=current pi
+focus
+
+launch --title "󰇥" --cwd=current yazi
+
+launch --title "" --bias 5 btop

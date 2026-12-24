@@ -1,0 +1,8 @@
+# Development environment
+layout fat:bias=80;full_size=1
+
+launch --title "nvim" --cwd=current nvim
+focus
+
+launch --title "term-1" --cwd=current
+launch --title "term-2" --cwd=current
